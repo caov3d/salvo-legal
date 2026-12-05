@@ -1,13 +1,21 @@
 {
-  "_nota": "Configuración remota de la app Salvo (la lee a diario, sin publicar versión). 'soat' va en null mientras no haya acuerdo con una aseguradora (sin aliado la app no muestra el botón de renovar SOAT). 'gasolina' es el precio de REFERENCIA mensual de la gasolina corriente por ciudad (Ministerio de Minas y Energía): con él la app calcula los galones de una tanqueada a partir de lo pagado. 'reglas' son las reglas de pico y placa: la app las valida y, si algo viene mal escrito, descarta esa ciudad y usa las que ya trae. Cada esquema nuevo (tipo de vehículo + vigenteDesde) se suma a los de la app; con el mismo tipo y vigenteDesde, lo de aquí corrige a lo de la app.",
+  "_nota": "Configuración remota de la app Salvo (la lee a diario, sin publicar versión). 'soat' va en null mientras no haya acuerdo con una aseguradora (sin aliado la app no muestra el botón de renovar SOAT). 'gasolina' y 'diesel' (ACPM) son el precio de REFERENCIA mensual por ciudad (Ministerio de Minas y Energía): con él la app calcula los galones de una tanqueada a partir de lo pagado. 'reglas' son las reglas de pico y placa: la app las valida y, si algo viene mal escrito, descarta esa ciudad y usa las que ya trae. Cada esquema nuevo (tipo de vehículo + vigenteDesde) se suma a los de la app; con el mismo tipo y vigenteDesde, lo de aquí corrige a lo de la app.",
   "soat": null,
   "gasolina": {
-    "mes": "2026-11",
+    "mes": "2026-12",
     "precios": {
       "valle-de-aburra": 16251,
       "cali": 16339
     },
-    "fuente": "Ministerio de Minas y Energía, precios de referencia de noviembre de 2026 (cifras de Portafolio, 30-oct-2026)"
+    "fuente": "Ministerio de Minas y Energía, precios de referencia de diciembre de 2026 (sin cambio frente a noviembre; cifras de la prensa)"
+  },
+  "diesel": {
+    "mes": "2026-12",
+    "precios": {
+      "valle-de-aburra": 11641,
+      "cali": 11763
+    },
+    "fuente": "Ministerio de Minas y Energía, precios de referencia del ACPM de diciembre de 2026 (sin cambio frente a noviembre; cifras de la prensa)"
   },
   "reglas": {
     "version": "2026-11-21",
