@@ -18,7 +18,7 @@
     "fuente": "Ministerio de Minas y Energía, precios de referencia del ACPM de diciembre de 2026 (sin cambio frente a noviembre; cifras de la prensa)"
   },
   "reglas": {
-    "version": "2026-11-21",
+    "version": "2026-12-20",
     "ciudades": [
       {
         "id": "valle-de-aburra",
@@ -68,6 +68,20 @@
           }
         ],
         "esquemas": [
+          {
+            "tipoVehiculo": "carro",
+            "extremoPlaca": "ultimo",
+            "vigenteDesde": "2026-12-23",
+            "vigenteHasta": "2027-01-11",
+            "ventanas": []
+          },
+          {
+            "tipoVehiculo": "moto",
+            "extremoPlaca": "primero",
+            "vigenteDesde": "2026-12-23",
+            "vigenteHasta": "2027-01-11",
+            "ventanas": []
+          },
           {
             "tipoVehiculo": "carro",
             "extremoPlaca": "ultimo",
@@ -628,6 +642,18 @@
                 "hasta": "20:00"
               }
             ]
+          }
+        ],
+        "suspensiones": [
+          {
+            "desde": "2026-12-23",
+            "hasta": "2027-01-11",
+            "tipos": [
+              "carro",
+              "moto"
+            ],
+            "motivo": "Temporada de fin de año",
+            "fuente": "Trinos oficiales de @FicoGutierrez y @AlcaldiadeBello, 20-dic-2026"
           }
         ]
       },
