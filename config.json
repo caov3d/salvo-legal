@@ -18,7 +18,7 @@
     "fuente": "Ministerio de Minas y Energía, precios de referencia del ACPM de diciembre de 2026 (sin cambio frente a noviembre; cifras de la prensa)"
   },
   "reglas": {
-    "version": "2026-12-20",
+    "version": "2026-12-22",
     "ciudades": [
       {
         "id": "valle-de-aburra",
@@ -78,6 +78,13 @@
           {
             "tipoVehiculo": "moto",
             "extremoPlaca": "primero",
+            "vigenteDesde": "2026-12-23",
+            "vigenteHasta": "2027-01-11",
+            "ventanas": []
+          },
+          {
+            "tipoVehiculo": "taxi",
+            "extremoPlaca": "ultimo",
             "vigenteDesde": "2026-12-23",
             "vigenteHasta": "2027-01-11",
             "ventanas": []
@@ -650,10 +657,11 @@
             "hasta": "2027-01-11",
             "tipos": [
               "carro",
-              "moto"
+              "moto",
+              "taxi"
             ],
             "motivo": "Temporada de fin de año",
-            "fuente": "Trinos oficiales de @FicoGutierrez y @AlcaldiadeBello, 20-dic-2026"
+            "fuente": "Trinos oficiales de @FicoGutierrez y @AlcaldiadeBello, 20-dic-2026; taxis: El Tiempo y Teleantioquia (cita a la Secretaría de Movilidad), 22-dic-2026"
           }
         ]
       },
